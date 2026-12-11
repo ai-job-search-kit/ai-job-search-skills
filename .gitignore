@@ -1,0 +1,28 @@
+# Your private files: never commit these
+facts.json
+**/facts.json
+confirmed-facts.md
+never-claim.md
+standard-answers.md
+my-*.md
+my-*.csv
+applications-tracker.csv.local
+resumes/
+postings/
+outputs/
+*.pdf
+*.docx
+
+# Tool output
+screener-report.md
+interview-prep.md
+posting.txt
+selftest-summary.json
+
+# Python / OS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.env
+*.log

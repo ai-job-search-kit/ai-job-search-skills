@@ -1,0 +1,15 @@
+Senior Site Reliability Engineer
+
+About You
+- 5+ years of experience in site reliability or production engineering.
+- Experience defining SLOs and error budgets.
+- Strong incident management and on-call experience, including postmortems.
+- Hands-on experience with AWS and Terraform.
+- Experience with Kubernetes in production.
+
+Preferred
+- Python scripting for automation.
+- Experience leading a team.
+
+Benefits
+- Medical, dental, and vision coverage.
