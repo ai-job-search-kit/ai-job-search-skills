@@ -1,0 +1,289 @@
+{
+  "_comment": "FICTIONAL EXAMPLE. Copy to facts.json and replace with your own confirmed facts. status: real = you have done it; adjacent = related real experience; gap = you have NONE (never add, never claim); undocumented = not in your record, ask yourself before anything is added. Never invent. Never list gaps on the resume.",
+  "owner": "Alex Sample",
+  "location": "Springfield, ST",
+  "actual_titles": [
+    "Staff Site Reliability Engineer",
+    "Engineering Manager, Reliability",
+    "Systems Administrator"
+  ],
+  "titles_never_held": [
+    "Director",
+    "Senior Director",
+    "Vice President",
+    "VP",
+    "Head of",
+    "CTO"
+  ],
+  "expected_dates": [
+    {
+      "org_regex": "Example Corp",
+      "start": "03/2015",
+      "end": "Present"
+    },
+    {
+      "org_regex": "Sample Systems",
+      "start": "06/2010",
+      "end": "02/2015"
+    }
+  ],
+  "accepted_overlaps": [
+    {
+      "a_org_regex": "Example Corp",
+      "b_org_regex": "Example Reserve Unit",
+      "note": "part-time service overlapping a civilian job; confirmed accurate. Do not change dates."
+    }
+  ],
+  "tenure_claims": [
+    {
+      "pattern": "(\\d+)\\s*years? (?:at|with) Example Corp",
+      "years": 11
+    }
+  ],
+  "credential_rules": [
+    {
+      "pattern": "top secret",
+      "severity": "HIGH",
+      "message": "Resume mentions a higher credential level than the facts file allows. State credentials exactly as they stand today."
+    },
+    {
+      "pattern": "license|licensed",
+      "must_match": false,
+      "severity": "LOW",
+      "message": "Resume mentions a license: confirm status and expiry are worded exactly."
+    }
+  ],
+  "knockouts": [
+    {
+      "posting_pattern": "must (?:hold|have) an? active .{0,30}clearance",
+      "message": "Posting requires a clearance you do not hold."
+    }
+  ],
+  "forbidden_claims": [
+    "AWS",
+    "Terraform",
+    "Python"
+  ],
+  "forbidden_regex": {
+    "AWS": "\\bAWS\\b|Amazon Web Services",
+    "Terraform": "terraform",
+    "Python": "python"
+  },
+  "noisy_concepts": [
+    "leadership",
+    "communication",
+    "projects",
+    "strategy",
+    "metrics",
+    "automation",
+    "degree",
+    "years_exp"
+  ],
+  "watch_outs": [
+    {
+      "concern": "Why are you leaving Example Corp after 11 years?",
+      "why": "Every interviewer asks; an improvised answer sounds evasive and may contradict the application.",
+      "answer": "TO CONFIRM: use your standard answer for why you are leaving, verbatim; never criticize a current or former employer."
+    }
+  ],
+  "question_bank": [
+    {
+      "concept": "slo",
+      "q": "How do you decide what to reliability-engineer first, and how do SLOs drive that?",
+      "facts": [
+        "F02",
+        "F03"
+      ]
+    },
+    {
+      "concept": "incident",
+      "q": "Walk me through a major incident you ran: detection, comms, fix, follow-through.",
+      "facts": [
+        "F03"
+      ]
+    },
+    {
+      "concept": "leadership",
+      "q": "How did you grow and structure your team?",
+      "facts": [
+        "F01"
+      ]
+    },
+    {
+      "concept": "automation",
+      "q": "What have you automated, and with what tools?",
+      "facts": [
+        "F04"
+      ]
+    },
+    {
+      "concept": "kubernetes",
+      "q": "What is your depth with Kubernetes?",
+      "facts": [
+        "F05"
+      ]
+    }
+  ],
+  "facts": [
+    {
+      "id": "F01",
+      "tags": [
+        "leadership"
+      ],
+      "text": "Led a team of 12 SREs across 3 sites; hired 5 and promoted 2."
+    },
+    {
+      "id": "F02",
+      "tags": [
+        "slo"
+      ],
+      "text": "Defined SLOs for 300 services and used error budgets to prioritize reliability work."
+    },
+    {
+      "id": "F03",
+      "tags": [
+        "incident"
+      ],
+      "text": "Cut overnight pages 40% across 300 services by tuning alerts and removing duplicates."
+    },
+    {
+      "id": "F04",
+      "tags": [
+        "automation"
+      ],
+      "text": "Automated rollback for 25 services, cutting recovery time from 30 minutes to 5 minutes."
+    },
+    {
+      "id": "F05",
+      "tags": [
+        "kubernetes"
+      ],
+      "text": "Led the team that migrated 20 services onto the company's container platform; operated them in production."
+    }
+  ],
+  "concepts": {
+    "kubernetes": {
+      "label": "Kubernetes / container platform",
+      "posting": "kubernetes|\\bk8s\\b|container orchestration|container platform",
+      "resume": "kubernetes|\\bk8s\\b|container",
+      "status": "adjacent",
+      "adjacent_facts": [
+        "F05"
+      ],
+      "claim": "Led teams operating production workloads on a container platform. Not cluster administration."
+    },
+    "aws": {
+      "label": "AWS",
+      "posting": "\\baws\\b|amazon web services",
+      "resume": "\\baws\\b",
+      "status": "gap",
+      "adjacent_facts": []
+    },
+    "terraform": {
+      "label": "Terraform",
+      "posting": "terraform",
+      "resume": "terraform",
+      "status": "gap",
+      "adjacent_facts": [
+        "F04"
+      ]
+    },
+    "python": {
+      "label": "Python",
+      "posting": "python",
+      "resume": "python",
+      "status": "gap",
+      "adjacent_facts": [
+        "F04"
+      ]
+    },
+    "slo": {
+      "label": "SLOs / error budgets",
+      "posting": "\\bslos?\\b|service level objectives?|error budgets?",
+      "resume": "\\bslos?\\b|service level objectives?|error budgets?",
+      "status": "real",
+      "adjacent_facts": [
+        "F02"
+      ],
+      "claim": "Defined SLOs for 300 services and used error budgets to prioritize work."
+    },
+    "incident": {
+      "label": "Incident management",
+      "posting": "incident (?:management|response|command)|on-?call|postmortems?",
+      "resume": "incident|on-?call|postmortem",
+      "status": "real",
+      "adjacent_facts": [
+        "F03"
+      ],
+      "claim": "Ran incident response; cut overnight pages 40%."
+    },
+    "oncall": {
+      "label": "On-call and escalation",
+      "posting": "on-?call|escalation",
+      "resume": "on-?call|escalat",
+      "status": "real",
+      "adjacent_facts": [
+        "F03"
+      ]
+    },
+    "observability": {
+      "label": "Monitoring and alerting",
+      "posting": "observability|monitoring|alerting",
+      "resume": "monitoring|alerting|observability",
+      "status": "real",
+      "adjacent_facts": [
+        "F03"
+      ]
+    },
+    "leadership": {
+      "label": "People leadership",
+      "posting": "lead(?:ing)? (?:a )?team|people management|managing engineers|hiring",
+      "resume": "led a team|managed|hired|coached",
+      "status": "real",
+      "adjacent_facts": [
+        "F01"
+      ]
+    },
+    "automation": {
+      "label": "Automation",
+      "posting": "automation|automate",
+      "resume": "automat",
+      "status": "real",
+      "adjacent_facts": [
+        "F04"
+      ]
+    },
+    "degree": {
+      "label": "Degree",
+      "posting": "bachelor|b\\.?s\\.? degree|degree in",
+      "resume": "bachelor|b\\.?s\\.?|degree",
+      "status": "real"
+    },
+    "soc2": {
+      "label": "SOC 2",
+      "posting": "soc ?2",
+      "resume": "soc ?2",
+      "status": "undocumented",
+      "claim": "Not in the facts file. Ask yourself whether you have real SOC 2 experience before adding anything."
+    }
+  },
+  "numbers_ok": [
+    "12",
+    "3",
+    "5",
+    "2",
+    "300",
+    "40",
+    "25",
+    "30",
+    "20",
+    "11",
+    "2010",
+    "2015"
+  ],
+  "resume_rules": [
+    "Never list gaps in the resume. Leave gaps for the phone screen; never replace a gap list with a false claim.",
+    "Headlines may use only titles you have held, or a target-role line that cannot be read as a held title.",
+    "Dates must match the facts file in every version."
+  ]
+}

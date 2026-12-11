@@ -1,0 +1,24 @@
+Alex Sample
+Staff Site Reliability Engineer | Incident Response, SLOs and Team Leadership
+Springfield, ST | 202-555-0142 | alex.sample@example.com
+
+Reliability leader who cuts incident load and builds teams that run services well. Cut overnight pages 40% across 300 services and led a team of 12 SREs across 3 sites.
+
+EXPERIENCE
+
+Staff Site Reliability Engineer
+Example Corp | 03/2015 - Present
+• Defined SLOs for 300 services and used error budgets to prioritize reliability work.
+• Cut overnight pages 40% across 300 services by tuning alerting and removing duplicate monitoring.
+• Automated rollback for 25 services, cutting recovery time from 30 minutes to 5 minutes.
+• Led the team that migrated 20 services onto the company's container platform and operated them in production.
+
+Systems Administrator
+Sample Systems | 06/2010 - 02/2015
+• Ran on-call and incident response for a 40-server environment; wrote postmortems for every major incident.
+
+SKILLS
+Incident management, SLOs, monitoring and alerting, automation, container platform operations
+
+EDUCATION
+Bachelor of Science, Example State University
