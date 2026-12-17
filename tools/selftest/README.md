@@ -31,7 +31,7 @@ Scoring: must-haves are worth 3 points, nice-to-haves 1; met = full, partial = h
 **It is a keyword and concept proxy, not an oracle.** Prose-style postings can score high because paragraphs become "must-haves". Validate it against your own outcomes (see the outcome-tracking skill).
 
 ## Optional local LLM persona
-Off by default. To add a second, LLM-based screener persona, run any OpenAI-compatible local server (LM Studio, Ollama, llama.cpp) and set:
+Off by default. To add a second, LLM-based screener persona, use any local or hosted OpenAI-compatible model server and set:
 ```
 export LLM_URL=http://localhost:1234      # base URL; enables the persona
 export LLM_MODEL=your-model-name

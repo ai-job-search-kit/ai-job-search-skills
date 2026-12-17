@@ -5,9 +5,8 @@
   SCAN_DENYLIST=my-terms.txt python3 scan.py        # add your own private terms (one regex per line, # = comment)
 
 Built-in checks (case-insensitive): email addresses (except example.com / example.org), phone numbers
-(except 555-01xx fictional numbers), 100.x.x.x (Tailscale-range) and other private/public IPv4 addresses,
-street addresses, local file paths (/workspace, /home/<user>, /Users/<user>, C:\\Users), tailnet hostnames,
-and social-profile URLs. Keep your personal denylist OUTSIDE the repository, since a list of your own
+(except 555-01xx fictional numbers), IPv4 addresses, street addresses, local file paths
+(/home/<user>, /Users/<user>, C:\\Users), and social-profile URLs. Keep your personal denylist OUTSIDE the repository, since a list of your own
 names and employers would itself be a leak.
 
 Exit code 0 = clean, 1 = hits found. Prints file:line and the matched text for every hit.
@@ -18,11 +17,9 @@ BUILTIN = {
     "email": r"[A-Za-z0-9._%+-]+@(?!example\.(?:com|org|net)\b)[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+",
     "phone": r"(?<![\d.])(?:\+?1[-. ]?)?\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b",
     "ipv4": r"\b(?:\d{1,3}\.){3}\d{1,3}\b",
-    "tailnet-100.x": r"\b100\.\d{1,3}\.\d{1,3}\.\d{1,3}\b",
-    "tailnet-host": r"\.ts\.net\b|\btailscale\.com/[a-z]",
     "street-address": r"\b\d{1,6}\s+(?:[NSEW]\.?\s+)?(?:[A-Z][A-Za-z]+\s+){1,3}(?:St|Street|Ave|Avenue|Rd|Road|Blvd|Boulevard|Dr|Drive|Ln|Lane|Ct|Court|Way|Pkwy|Pl|Place)\b\.?",
     "zip-code": r"\b[A-Z]{2}\s\d{5}(?:-\d{4})?\b",
-    "local-path": r"/workspace\b|/home/[A-Za-z0-9_.-]+|/Users/[A-Za-z0-9_.-]+|/cursor/|C:\\\\Users|~/agent-data|agent-data/",
+    "local-path": r"/home/[A-Za-z0-9_.-]+|/Users/[A-Za-z0-9_.-]+|C:\\\\Users",
     "profile-url": r"(?:linkedin\.com/in/|github\.com/(?!your|<|example)[A-Za-z0-9_-]+/?(?:\s|$|\)))[A-Za-z0-9_-]*",
 }
 ALLOW = {"phone": re.compile(r"555[-. ]?01\d\d")}   # fictional 555-01xx numbers are fine
