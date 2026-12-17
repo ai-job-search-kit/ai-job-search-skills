@@ -70,7 +70,7 @@ The flow looks like this:
 
 ## 7. Apply with confirmed answers
 
-**What it does.** The agent goes through the application form and proposes an answer for each question, taken from your standard answers and facts file. It flags any new or unclear question for you, then shows you every answer before anything is submitted.
+**What it does.** The agent goes through the application form and proposes an answer for each question, taken from your standard answers and facts file. It flags any new or unclear question for you, even after you have approved submitting, then shows you every answer before anything is submitted. Terms, consent boxes, and e-signatures need your explicit OK, and if you want to review a form yourself, it stops.
 
 **Why it matters.** Forms include automatic-rejection questions (work authorization, location, licenses) and legal statements. A guessed answer can reject you or cause trouble later. Different salary or start-date answers across forms and calls raise doubts.
 
@@ -79,7 +79,7 @@ The flow looks like this:
 
 ## 8. Recruiter-prep packet
 
-**What it does.** When a recruiter or hiring contact schedules a call, the agent builds one prep document. It covers the role and how you match it, the company, the resume you sent, a 60-second pitch, likely questions with answers, pay and logistics, questions to ask them, and watch-outs.
+**What it does.** For every interview or screen, including later rounds, the agent builds one prep document and delivers it at least 2 hours before the start. It covers the role and how you match it, a cited company summary, a 60-second pitch, likely questions with suggested answers, pay and logistics, questions to ask them, and watch-outs, and it appends the exact resume you submitted as its own pages.
 
 **Why it matters.** Recruiters compare what you say with what you wrote. Walking in without knowing which resume version they have, or what salary you entered, leads to mixed messages.
 
@@ -88,7 +88,7 @@ The flow looks like this:
 
 ## 9. Track outcomes
 
-**What it does.** Every application goes into one table with its source, role type, resume version, and stage (applied, recruiter contact, screen, interviews, offer, rejected). The agent summarizes response rates by source, role type, and resume version.
+**What it does.** Every application goes into one table with its source, role type, resume version, and stage (applied, recruiter contact, screen, interviews, offer, rejected). After each submit, the agent backs up the table, adds the row, reruns the tally, and notes whether the confirmation email arrived. The agent summarizes response rates by source, role type, and resume version, and counts applications with no reply after 30 days as ghosted.
 
 **Why it matters.** Without tracking, you can't tell whether silence comes from the resume, the job board, or the kinds of roles you're targeting, and follow-ups slip.
 
@@ -103,3 +103,12 @@ The flow looks like this:
 
 **You:** decide what to change.
 **The agent:** suggests changes and keeps the files up to date.
+
+## A habit that runs through all of it: verify before reporting
+
+**What it does.** Before sending you research results, the agent re-checks pay figures, links, locations, and facts against their sources. After any change, such as submitting an application, adding a tracker row, or rebuilding a resume, it reads the result back from the source before calling it done.
+
+**Why it matters.** Postings close, a job board can disagree with the employer's own site, and a form can show an error even when the submit went through. Checking first keeps wrong or half-finished results from reaching you.
+
+**You:** point out anything that turned out to be wrong.
+**The agent:** checks first, says what it checked, and labels anything unconfirmed as unverified.

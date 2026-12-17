@@ -7,4 +7,10 @@ The CSV holds headers only; add a row after each submit and update its stage as 
 (CSV files can't carry comments, so this note lives beside the file.)
 -->
 
-Stages: applied, received, recruiter contact, screen, first round, later rounds, final round, offer, rejected, withdrawn.
+Stages: applied, received, recruiter contact, screen, first round, later rounds, final round, offer, accepted, rejected, withdrawn, ghosted (still applied after 30 days; the tally counts this automatically).
+
+After each submit: back up this file, add the row, then run the tally:
+```
+python3 tools/outcomes/tally.py templates/applications-tracker.csv
+```
+

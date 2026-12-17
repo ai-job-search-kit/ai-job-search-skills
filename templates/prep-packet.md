@@ -9,6 +9,7 @@ Keep pay answers consistent with what was entered on the application.
 - When / format: {{DATE_TIME_TZ}} · {{PHONE/VIDEO}}
 - Who: {{CONTACT_NAME}}, {{CONTACT_TITLE}}
 - Role: {{ROLE}} · {{LOCATION/REMOTE}}
+- Posting: {{POSTING_LINK}}
 - Posted pay: {{RANGE}} · Entered on application: {{AMOUNT}}
 
 ## The role
@@ -23,8 +24,8 @@ Keep pay answers consistent with what was entered on the application.
 - Version: {{manager/IC, tailored file name}} · Self-test score: {{NN/100}}
 - Anything that could be questioned: {{...}}
 
-## {{COMPANY}} in 60 seconds
-- {{What they do, size, recent news — checkable sources only; mark unverified items}}
+## Company summary
+- {{What they do and for whom, size, headquarters, ownership or funding, leadership, recent news, work-model signals, stack hints. Cite each fact with a link; mark unverified items}}
 
 ## What they'll likely probe
 1. {{...}}
@@ -65,6 +66,12 @@ Keep pay answers consistent with what was entered on the application.
 | Topic | Watch-out |
 |---|---|
 | {{...}} | {{...}} |
+
+## TO CONFIRM (consolidated)
+1. {{Every open item from the packet, in one list}}
+
+## Appended
+The exact resume submitted for this role follows this packet as its own pages, and is also provided as a separate file.
 
 ## Sources
 - {{...}}
